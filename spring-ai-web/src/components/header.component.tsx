@@ -50,6 +50,11 @@ export const Header: React.FC = () => {
                             href="/resume-reviewer">
                             Resume Reviewer
                             </Nav.Link>
+                            <Nav.Link
+                            as={NavLink}
+                            href="/interview-simulator">
+                            Interview Simulator
+                            </Nav.Link>
                         </Nav>
                     </Offcanvas.Body>
                 </Offcanvas>

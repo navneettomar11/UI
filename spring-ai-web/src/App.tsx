@@ -1,8 +1,9 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import './App.css'
-import { Header } from './components/Header';
+import { Header } from './components/header.component';
 import { ResumeReviewerComponent } from './modules/resume-viewer/resume-reviewer.component';
 import GlobalLoader from './components/global-loader.component';
+import { InterviewSimulatorComponent } from './modules/interview-simulator/interview-simulator.component';
 
 const App: React.FC = () => {
   
@@ -17,8 +18,7 @@ const App: React.FC = () => {
             {/* Main content goes here */}
             <Routes>
               <Route path="/resume-reviewer" element={<ResumeReviewerComponent />} />
-              <Route path="/about" element={<div className="container"><h1>About Me</h1><p>This is the about page.</p></div>} />
-              <Route path="/projects" element={<div className="container"><h1>My Projects</h1><p>This is the projects page.</p></div>} />
+              <Route path="/interview-simulator" element={<InterviewSimulatorComponent />} />
             </Routes>
           </main>
           <footer className="bg-light py-3 mt-auto">
